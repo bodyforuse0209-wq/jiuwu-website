@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>玖伍起重工程行｜學生小資族搬家</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;
+  background:#050505;
+  color:#f7f0df;
+}
+
+.poster{
+  min-height:100vh;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:
+    radial-gradient(circle at 82% 8%,rgba(212,175,55,.18),transparent 28%),
+    radial-gradient(circle at 12% 92%,rgba(212,175,55,.10),transparent 30%),
+    linear-gradient(160deg,#050505,#111,#070707);
+}
+
+.card{
+  width:100%;
+  max-width:800px;
+  border:1px solid rgba(200,169,106,.72);
+  border-radius:28px;
+  padding:24px 18px 20px;
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.015)),
+    #0b0b0b;
+  box-shadow:0 0 42px rgba(212,175,55,.16);
+  position:relative;
+  overflow:hidden;
+}
+
+.card:before{
+  content:"04";
+  position:absolute;
+  top:16px;
+  left:18px;
+  color:#c8a96a;
+  letter-spacing:3px;
+  font-size:20px;
+}
+
+.badge{
+  margin:0 auto 10px;
+  width:max-content;
+  border:1px solid rgba(200,169,106,.55);
+  border-radius:999px;
+  padding:6px 14px;
+  color:#c8a96a;
+  font-size:12px;
+  letter-spacing:3px;
+}
+
+h1{
+  margin:10px 0 6px;
+  text-align:center;
+  font-size:32px;
+  letter-spacing:4px;
+}
+
+.sub{
+  text-align:center;
+  color:#c8a96a;
+  font-size:14px;
+  letter-spacing:2px;
+  margin-bottom:12px;
+}
+
+.desc{
+  text-align:center;
+  color:#d8c8a3;
+  font-size:13px;
+  line-height:1.8;
+  margin-bottom:16px;
+}
+
+.plan-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+.plan-card{
+  border:1px solid rgba(200,169,106,.38);
+  border-radius:20px;
+  padding:15px 14px;
+  background:
+    linear-gradient(145deg,rgba(212,175,55,.09),rgba(255,255,255,.025));
+  position:relative;
+}
+
+.plan-card.highlight{
+  border:1px solid rgba(212,175,55,.65);
+  background:
+    radial-gradient(circle at top right,rgba(212,175,55,.15),transparent 45%),
+    linear-gradient(145deg,rgba(212,175,55,.10),rgba(255,255,255,.025));
+}
+
+.plan-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:12px;
+  margin-bottom:8px;
+}
+
+.plan-name{
+  color:#fff;
+  font-size:17px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+.plan-price{
+  color:#f8e5a7;
+  font-size:15px;
+  font-weight:900;
+  white-space:nowrap;
+}
+
+.plan-tag{
+  display:inline-block;
+  margin-bottom:8px;
+  padding:4px 10px;
+  border-radius:999px;
+  border:1px solid rgba(200,169,106,.38);
+  color:#c8a96a;
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+.plan-text{
+  color:#e7d8b5;
+  font-size:12.5px;
+  line-height:1.8;
+}
+
+.section{
+  margin-top:16px;
+}
+
+.section-title{
+  color:#c8a96a;
+  font-size:15px;
+  font-weight:800;
+  margin-bottom:10px;
+  letter-spacing:1px;
+}
+
+.option-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.option-grid label{
+  border:1px solid rgba(200,169,106,.45);
+  border-radius:15px;
+  padding:12px 10px;
+  background:rgba(255,255,255,.025);
+  color:#f5f1e8;
+  font-size:14px;
+  text-align:center;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.option-grid input{
+  display:none;
+}
+
+.option-grid label:has(input:checked){
+  background:linear-gradient(135deg,#d4af37,#9f7a2f);
+  color:#080808;
+  font-weight:800;
+  box-shadow:0 0 16px rgba(212,175,55,.25);
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+input, textarea, select{
+  width:100%;
+  padding:13px 14px;
+  border-radius:15px;
+  border:1px solid rgba(200,169,106,.45);
+  background:#111;
+  color:#fff;
+  font-size:14px;
+  outline:none;
+}
+
+textarea{
+  min-height:92px;
+  resize:vertical;
+  margin-top:10px;
+}
+
+.photo-box{
+  margin-top:14px;
+  padding:14px 12px;
+  border-radius:18px;
+  border:1px solid rgba(212,175,55,.42);
+  background:rgba(212,175,55,.06);
+  color:#f2e7cc;
+  font-size:13px;
+  line-height:1.8;
+}
+
+.copy-btn{
+  width:100%;
+  margin-top:16px;
+  padding:15px;
+  border-radius:999px;
+  border:1px solid #c8a96a;
+  background:linear-gradient(135deg,#d4af37,#9f7a2f);
+  color:#080808;
+  font-weight:900;
+  font-size:15px;
+  letter-spacing:2px;
+  cursor:pointer;
+}
+
+.note{
+  margin-top:12px;
+  text-align:center;
+  color:#c8a96a;
+  font-size:12px;
+  line-height:1.7;
+}
+
+.footer{
+  margin-top:10px;
+  text-align:center;
+  font-size:11px;
+  color:rgba(200,169,106,.75);
+  letter-spacing:4px;
+}
+
+@media(max-width:620px){
+  .poster{padding:14px}
+  .card{padding:22px 14px 18px}
+  h1{font-size:28px}
+  .plan-grid{grid-template-columns:1fr}
+  .option-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .plan-top{align-items:flex-start}
+}
+</style>
+</head>
+
+<body>
+<div class="poster">
+  <div class="card">
+
+    <div class="badge">玖伍起重工程行</div>
+
+    <h1>學生小資族搬家</h1>
+    <div class="sub">自助搬家｜小資套餐｜快速估價</div>
+
+    <div class="desc">
+      適合學生、宿舍、套房與小資族搬遷需求。<br>
+      先選擇方案，再填寫資料複製貼回 LINE，並另外傳送照片。
+    </div>
+
+    <div class="plan-grid">
+
+      <div class="plan-card highlight">
+        <div class="plan-top">
+          <div class="plan-name">自助搬家</div>
+          <div class="plan-price">$1,000 起</div>
+        </div>
+        <div class="plan-tag">自行上下貨｜運費依距離而定</div>
+        <div class="plan-text">
+          適合已自行打包整理，<br>
+          只需車輛協助載運的小資搬家需求。
+        </div>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-top">
+          <div class="plan-name">輕旅方案</div>
+          <div class="plan-price">$1,200 起</div>
+        </div>
+        <div class="plan-tag">少量行李｜宿舍首選</div>
+        <div class="plan-text">
+          適合少量搬運需求。<br>
+          參考內容：10 個紙箱＋2 個行李箱。
+        </div>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-top">
+          <div class="plan-name">小資方案</div>
+          <div class="plan-price">$2,500 起</div>
+        </div>
+        <div class="plan-tag">小型套房｜基本搬遷</div>
+        <div class="plan-text">
+          適合學生或小資族基本搬家。<br>
+          參考內容：20 個紙箱＋小型家具家電 5 樣。
+        </div>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-top">
+          <div class="plan-name">安居方案</div>
+          <div class="plan-price">$3,500 起</div>
+        </div>
+        <div class="plan-tag">完整套房｜省力搬家</div>
+        <div class="plan-text">
+          適合完整套房搬遷。<br>
+          參考內容：套房家具、家電與生活用品整體搬運。
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-title">請選擇方案</div>
+      <div class="option-grid">
+        <label><input type="radio" name="plan" value="自助搬家｜運費 $1,000 起（依距離而定）">自助搬家</label>
+        <label><input type="radio" name="plan" value="輕旅方案｜$1,200 起">輕旅方案</label>
+        <label><input type="radio" name="plan" value="小資方案｜$2,500 起">小資方案</label>
+        <label><input type="radio" name="plan" value="安居方案｜$3,500 起">安居方案</label>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">請填寫基本資訊</div>
+
+      <div class="form-grid">
+        <input id="name" type="text" placeholder="稱呼 / 姓名">
+        <input id="moveDate" type="text" placeholder="搬運日期，例如：5/20 上午">
+        <input id="fromPlace" type="text" placeholder="搬出地點">
+        <input id="toPlace" type="text" placeholder="搬入地點">
+        <input id="floorInfo" type="text" placeholder="樓層，例如：3樓 / 8樓">
+
+        <select id="elevator">
+          <option value="">是否有電梯</option>
+          <option value="搬出搬入皆有電梯">搬出搬入皆有電梯</option>
+          <option value="搬出有電梯，搬入無電梯">搬出有電梯，搬入無電梯</option>
+          <option value="搬出無電梯，搬入有電梯">搬出無電梯，搬入有電梯</option>
+          <option value="搬出搬入皆無電梯">搬出搬入皆無電梯</option>
+        </select>
+
+        <select id="moveType">
+          <option value="">搬運方式</option>
+          <option value="自助搬家：自行上下貨，只需車輛協助">自助搬家</option>
+          <option value="搬家服務：需師傅協助上下樓搬運">搬家服務</option>
+          <option value="尚不確定，想請專人建議">尚不確定</option>
+        </select>
+
+        <select id="extraNeed">
+          <option value="">加購 / 特殊需求</option>
+          <option value="無特殊需求">無特殊需求</option>
+          <option value="需要樓層搬運">需要樓層搬運</option>
+          <option value="需要家具拆裝">需要家具拆裝</option>
+          <option value="需要廢棄物清運">需要廢棄物清運</option>
+          <option value="有大型物件或特殊需求">有大型物件或特殊需求</option>
+        </select>
+      </div>
+
+      <textarea id="items" placeholder="物品簡述，例如：紙箱10個、行李箱2個、床墊1張、書桌1張、小冰箱1台"></textarea>
+    </div>
+
+    <div class="photo-box">
+      📷 請另外提供照片，估價會更準確：<br>
+      ① 紙箱 / 行李 / 家具照片<br>
+      ② 樓梯 / 電梯 / 搬運路線照片<br>
+      ③ 若有清運、大型物件或拆裝需求，請一併拍攝
+    </div>
+
+    <button class="copy-btn" onclick="copyStudentPlan()">複製學生搬家估價內容</button>
+
+    <div class="note">
+      自助搬家運費依距離而定；搬家服務依距離、樓層、電梯、物品數量與搬運方式調整。
+    </div>
+
+    <div class="footer">STUDENT SMART MOVING PLAN</div>
+
+  </div>
+</div>
+
+<script>
+function copyStudentPlan() {
+  const selected = document.querySelector('input[name="plan"]:checked');
+  const plan = selected ? selected.value : '尚未選擇方案';
+
+  const getValue = (id) => document.getElementById(id).value || '未填寫';
+
+  const text =
+`您好，我想詢問【玖伍起重工程行】學生小資族搬家
+
+① 選擇方案：${plan}
+② 稱呼 / 姓名：${getValue('name')}
+③ 搬運日期：${getValue('moveDate')}
+④ 搬出地點：${getValue('fromPlace')}
+⑤ 搬入地點：${getValue('toPlace')}
+⑥ 樓層：${getValue('floorInfo')}
+⑦ 電梯狀況：${getValue('elevator')}
+⑧ 搬運方式：${getValue('moveType')}
+⑨ 加購 / 特殊需求：${getValue('extraNeed')}
+⑩ 物品簡述：${getValue('items')}
+
+📷 我會另外提供紙箱、行李、家具、樓梯/電梯與搬運路線照片`;
+
+  navigator.clipboard.writeText(text).then(() => {
+    alert("已複製學生搬家估價內容，請回到 LINE 貼上並另外傳送照片。");
+  });
+}
+</script>
+
+</body>
+</html>

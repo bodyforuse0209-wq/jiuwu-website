@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>玖伍起重工程行｜服務項目</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;
+  background:#050505;
+  color:#f7f0df;
+}
+.poster{
+  min-height:100vh;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:
+    radial-gradient(circle at 80% 10%,rgba(212,175,55,.18),transparent 28%),
+    radial-gradient(circle at 10% 90%,rgba(212,175,55,.12),transparent 30%),
+    linear-gradient(160deg,#050505,#111,#070707);
+}
+.card{
+  width:100%;
+  max-width:720px;
+  border:1px solid rgba(200,169,106,.7);
+  border-radius:26px;
+  padding:24px 18px 20px;
+  background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
+  box-shadow:0 0 40px rgba(212,175,55,.16);
+  position:relative;
+  overflow:hidden;
+}
+.card:before{
+  content:"02";
+  position:absolute;
+  top:16px;
+  left:18px;
+  color:#c8a96a;
+  letter-spacing:3px;
+  font-size:20px;
+}
+.badge{
+  margin:0 auto 10px;
+  width:max-content;
+  border:1px solid rgba(200,169,106,.55);
+  border-radius:999px;
+  padding:6px 14px;
+  color:#c8a96a;
+  font-size:12px;
+  letter-spacing:3px;
+}
+h1{
+  margin:10px 0 6px;
+  text-align:center;
+  font-size:34px;
+  letter-spacing:6px;
+}
+.sub{
+  text-align:center;
+  color:#c8a96a;
+  font-size:14px;
+  letter-spacing:2px;
+  margin-bottom:16px;
+}
+.slogan{
+  text-align:center;
+  font-size:14px;
+  line-height:1.8;
+  color:#d8c8a3;
+  margin-bottom:18px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.service{
+  min-height:128px;
+  border:1px solid rgba(200,169,106,.36);
+  border-radius:20px;
+  padding:15px 13px;
+  background:
+    linear-gradient(145deg,rgba(212,175,55,.09),rgba(255,255,255,.025));
+  position:relative;
+}
+.num{
+  position:absolute;
+  right:14px;
+  top:12px;
+  color:rgba(200,169,106,.45);
+  font-size:18px;
+  letter-spacing:1px;
+}
+.icon{
+  font-size:24px;
+  margin-bottom:8px;
+}
+.title{
+  color:#fff;
+  font-size:17px;
+  font-weight:700;
+  letter-spacing:1px;
+  margin-bottom:7px;
+}
+.text{
+  color:#d9c9a5;
+  font-size:13px;
+  line-height:1.65;
+}
+.features{
+  margin-top:16px;
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:8px;
+}
+.feature{
+  border:1px solid rgba(200,169,106,.32);
+  border-radius:999px;
+  padding:9px 6px;
+  text-align:center;
+  color:#f2e5c7;
+  font-size:12px;
+  background:rgba(255,255,255,.025);
+}
+.note{
+  margin-top:15px;
+  text-align:center;
+  color:#c8a96a;
+  font-size:13px;
+  line-height:1.7;
+}
+.footer{
+  margin-top:12px;
+  text-align:center;
+  font-size:11px;
+  color:rgba(200,169,106,.75);
+  letter-spacing:4px;
+}
+@media(max-width:430px){
+  .poster{padding:14px}
+  .card{padding:22px 14px 18px}
+  h1{font-size:30px}
+  .grid{gap:10px}
+  .service{min-height:122px;padding:13px 11px}
+  .title{font-size:16px}
+  .text{font-size:12.5px}
+  .features{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+<div class="poster">
+  <div class="card">
+
+    <div class="badge">玖伍起重工程行</div>
+
+    <h1>服務項目</h1>
+    <div class="sub">專業搬運｜起重吊掛｜拆裝清運</div>
+
+    <div class="slogan">
+      從居家搬遷到特殊吊掛，<br>
+      以專業規劃，完成每一次安心搬運。
+    </div>
+
+    <div class="grid">
+
+      <div class="service">
+        <div class="num">01</div>
+        <div class="icon">🚚</div>
+        <div class="title">搬家服務</div>
+        <div class="text">居家搬家｜套房搬家<br>家庭搬家｜學生搬家</div>
+      </div>
+
+      <div class="service">
+        <div class="num">02</div>
+        <div class="icon">📦</div>
+        <div class="title">專業搬運</div>
+        <div class="text">單件家具｜大型物件<br>樓層搬運｜特殊搬運</div>
+      </div>
+
+      <div class="service">
+        <div class="num">03</div>
+        <div class="icon">🏗️</div>
+        <div class="title">工程服務</div>
+        <div class="text">家具拆裝｜起重吊掛<br>特殊吊運｜現場評估</div>
+      </div>
+
+      <div class="service">
+        <div class="num">04</div>
+        <div class="icon">🧹</div>
+        <div class="title">清運服務</div>
+        <div class="text">廢棄物清運｜舊家具<br>大型雜物｜搬後整理</div>
+      </div>
+
+    </div>
+
+    <div class="features">
+      <div class="feature">價格透明</div>
+      <div class="feature">專人評估</div>
+      <div class="feature">安全搬運</div>
+    </div>
+
+    <div class="note">
+      特殊需求可傳送現場或物品照片，<br>
+      由專人協助評估最合適方案。
+    </div>
+
+    <div class="footer">PROFESSIONAL MOVING SERVICE</div>
+
+  </div>
+</div>
+</body>
+</html>

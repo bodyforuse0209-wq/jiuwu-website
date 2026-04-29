@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>玖伍起重工程行｜免費估價</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  background:
+    radial-gradient(circle at top right, rgba(212,175,55,0.15), transparent 30%),
+    linear-gradient(180deg, #050505, #111);
+  color: #f5f1e8;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015)),
+    #0b0b0b;
+  border: 1px solid rgba(200,169,106,0.65);
+  border-radius: 26px;
+  padding: 28px 20px 24px;
+  box-shadow: 0 0 30px rgba(212,175,55,0.13);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "01";
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  font-size: 22px;
+  color: #c8a96a;
+  letter-spacing: 2px;
+}
+
+.brand {
+  text-align: center;
+  color: #c8a96a;
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-top: 8px;
+}
+
+h1 {
+  text-align: center;
+  margin: 30px 0 8px;
+  font-size: 34px;
+  letter-spacing: 5px;
+  color: #fff;
+}
+
+.subtitle {
+  text-align: center;
+  color: #c8a96a;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.desc {
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #ddd2ba;
+  margin-bottom: 22px;
+}
+
+.section {
+  margin-top: 18px;
+}
+
+.section-title {
+  color: #c8a96a;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.option-grid label {
+  border: 1px solid rgba(200,169,106,0.45);
+  border-radius: 15px;
+  padding: 13px 10px;
+  background: rgba(255,255,255,0.025);
+  color: #f5f1e8;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-grid input {
+  display: none;
+}
+
+.option-grid label:has(input:checked) {
+  background: linear-gradient(135deg, #d4af37, #9f7a2f);
+  color: #080808;
+  font-weight: 700;
+  box-shadow: 0 0 16px rgba(212,175,55,0.25);
+}
+
+input, textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 15px;
+  border: 1px solid rgba(200,169,106,0.45);
+  background: #111;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.photo-box {
+  margin-top: 16px;
+  padding: 15px;
+  border-radius: 17px;
+  border: 1px solid rgba(212,175,55,0.45);
+  background: rgba(212,175,55,0.06);
+  color: #e8d8b3;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.copy-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 999px;
+  border: 1px solid #c8a96a;
+  background: linear-gradient(135deg, #d4af37, #9f7a2f);
+  color: #080808;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #c8a96a;
+  letter-spacing: 3px;
+}
+
+@media (max-width: 420px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .option-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+  <div class="card">
+
+    <div class="brand">玖伍起重工程行</div>
+
+    <h1>免費估價</h1>
+    <div class="subtitle">線上填寫｜快速回覆</div>
+
+    <div class="desc">
+      請先勾選需求並填寫基本資訊，<br>
+      複製後貼回 LINE，再另外傳送照片給我們。
+    </div>
+
+    <div class="section">
+      <div class="section-title">請選擇服務需求</div>
+
+      <div class="option-grid">
+        <label><input type="checkbox" value="居家搬家">居家搬家</label>
+        <label><input type="checkbox" value="學生搬家">學生搬家</label>
+        <label><input type="checkbox" value="單件家具搬運">單件家具搬運</label>
+        <label><input type="checkbox" value="廢棄物清運">廢棄物清運</label>
+        <label><input type="checkbox" value="家具拆裝">家具拆裝</label>
+        <label><input type="checkbox" value="起重吊掛">起重吊掛</label>
+        <label><input type="checkbox" value="樓層搬運">樓層搬運</label>
+        <label><input type="checkbox" value="其他特殊需求">其他特殊需求</label>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">請填寫基本資訊</div>
+
+      <input id="moveDate" type="text" placeholder="搬運日期，例如：5/20 上午">
+      <input id="fromPlace" type="text" placeholder="搬出地點">
+      <input id="toPlace" type="text" placeholder="搬入地點">
+      <input id="floorInfo" type="text" placeholder="樓層 / 是否有電梯，例如：3樓無電梯">
+      <textarea id="items" placeholder="搬運物品簡述，例如：床墊、冰箱、衣櫃、紙箱約10箱"></textarea>
+    </div>
+
+    <div class="photo-box">
+      📷 請另外傳送照片，估價會更準確：<br>
+      ① 大型家具照片<br>
+      ② 樓梯 / 電梯 / 搬運路線照片<br>
+      ③ 需要清運的物品照片
+    </div>
+
+    <button class="copy-btn" onclick="copyEstimate()">複製估價內容</button>
+
+    <div class="footer">專業用心・安全第一・使命必達</div>
+
+  </div>
+</div>
+
+<script>
+function copyEstimate() {
+  const checked = Array.from(document.querySelectorAll('.option-grid input:checked'))
+    .map(item => item.value)
+    .join('、') || '尚未勾選';
+
+  const moveDate = document.getElementById('moveDate').value || '未填寫';
+  const fromPlace = document.getElementById('fromPlace').value || '未填寫';
+  const toPlace = document.getElementById('toPlace').value || '未填寫';
+  const floorInfo = document.getElementById('floorInfo').value || '未填寫';
+  const items = document.getElementById('items').value || '未填寫';
+
+  const text =
+`您好，我想詢問【玖伍起重工程行】免費估價
+
+① 服務需求：${checked}
+② 搬運日期：${moveDate}
+③ 搬出地點：${fromPlace}
+④ 搬入地點：${toPlace}
+⑤ 樓層 / 是否有電梯：${floorInfo}
+⑥ 搬運物品簡述：${items}
+
+📷 我會另外提供家具、樓梯/電梯、搬運路線或清運物品照片`;
+
+  navigator.clipboard.writeText(text).then(() => {
+    alert("已複製估價內容，請回到 LINE 貼上，並另外傳送照片。");
+  });
+}
+</script>
+
+</body>
+</html>
